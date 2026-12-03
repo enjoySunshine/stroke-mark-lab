@@ -1,0 +1,10 @@
+{
+  "name": "stroke-mark-lab",
+  "version": "1.0.0",
+  "description": "Length and point along a drawn stroke",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
